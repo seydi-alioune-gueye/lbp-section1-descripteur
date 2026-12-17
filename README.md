@@ -84,3 +84,4 @@ L'image de visage fournie sur la page du cours n'est pas incluse. L'enregistrer 
 - [Section 4](https://github.com/seydi-alioune-gueye/lbp-section4-multiechelle)
 - [Section 5](https://github.com/seydi-alioune-gueye/lbp-section5-augmentation)
 - [Section 6](https://github.com/seydi-alioune-gueye/lbp-section6-multivues)
+- [Deep learning (Keras)](https://github.com/seydi-alioune-gueye/lbp-section8-deeplearning)
